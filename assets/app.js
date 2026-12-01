@@ -189,7 +189,7 @@
 
   /* ---------- Rendering ------------------------------------------------ */
 
-  const MEDALS = ['🥇', '🥈', '🥉'];
+  const MEDALS = ['🥇', '🥈', '🥉', '🏅', '🏅', '🏅', '🏅', '🏅', '🏅', '🏅'];
   let board = null;
   let showingAll = false;
 
@@ -257,9 +257,10 @@
   function renderPrizes(prizes, playerCount) {
     $('prize-grid').innerHTML = prizes.map((amount, i) => {
       const claimed = i < playerCount;
+      const medal = MEDALS[i] || '\ud83c\udfc5';
       return `
       <li class="prize prize--${i + 1}${claimed ? '' : ' prize--unclaimed'}">
-        <span class="prize__rank">${ordinal(i + 1)}</span>
+        <span class="prize__rank">${medal} ${ordinal(i + 1)} Place</span>
         <span class="prize__amt">${claimed ? money.format(amount) : '\u2014'}</span>
       </li>`;
     }).join('');
