@@ -15,44 +15,44 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 4263,
-  "playerCount": 14,
-  "cacheUpdatedAt": "2026-12-02 19:24:44",
-  "updatedAt": "2026-12-02T19:24:44.228Z",
+  "totalWagered": 4594.11,
+  "playerCount": 15,
+  "cacheUpdatedAt": "2026-12-03 22:03:34",
+  "updatedAt": "2026-12-03T22:03:35.029Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Tina1984",
       "hash": "215cce1b45439708",
-      "wagered": 3016.76,
+      "wagered": 3032.17,
       "prize": 200
     },
     {
       "rank": 2,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 642.27,
+      "wagered": 767.61,
       "prize": 120
     },
     {
       "rank": 3,
       "masked": "Viivk",
       "hash": "a754cda74ff77c40",
-      "wagered": 252.74,
+      "wagered": 370.88,
       "prize": 80
     },
     {
       "rank": 4,
       "masked": "missbridie",
       "hash": "ee3752b6b9ffa3b3",
-      "wagered": 124.48,
+      "wagered": 128.21,
       "prize": 60
     },
     {
       "rank": 5,
       "masked": "Neurochronic",
       "hash": "612d5847d20602be",
-      "wagered": 68.93,
+      "wagered": 125.61,
       "prize": 40
     },
     {
@@ -71,23 +71,23 @@
     },
     {
       "rank": 8,
-      "masked": "LeDropcatz",
-      "hash": "304a3e2d514c0845",
-      "wagered": 28.54,
+      "masked": "DJNS",
+      "hash": "cfcceb8a5ad4808b",
+      "wagered": 29.27,
       "prize": 0
     },
     {
       "rank": 9,
-      "masked": "DJNS",
-      "hash": "cfcceb8a5ad4808b",
-      "wagered": 27.61,
+      "masked": "LeDropcatz",
+      "hash": "304a3e2d514c0845",
+      "wagered": 28.91,
       "prize": 0
     },
     {
       "rank": 10,
       "masked": "Besoo442",
       "hash": "7f7881c902bfb203",
-      "wagered": 12.5,
+      "wagered": 22,
       "prize": 0
     },
     {
@@ -113,6 +113,13 @@
     },
     {
       "rank": 14,
+      "masked": "sextos007",
+      "hash": "ca796ee6ada2d15e",
+      "wagered": 0.3,
+      "prize": 0
+    },
+    {
+      "rank": 15,
       "masked": "SkillTheRed",
       "hash": "088318184ca5ffc2",
       "wagered": 0.06,
