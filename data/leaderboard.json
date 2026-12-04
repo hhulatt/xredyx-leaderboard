@@ -15,23 +15,23 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 4645.3,
+  "totalWagered": 5774.39,
   "playerCount": 15,
-  "cacheUpdatedAt": "2026-12-03 22:59:32",
-  "updatedAt": "2026-12-03T22:59:32.237Z",
+  "cacheUpdatedAt": "2026-12-04 11:29:51",
+  "updatedAt": "2026-12-04T11:29:52.035Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Tina1984",
       "hash": "215cce1b45439708",
-      "wagered": 3032.17,
+      "wagered": 3045.47,
       "prize": 200
     },
     {
       "rank": 2,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 818.79,
+      "wagered": 1921.27,
       "prize": 120
     },
     {
@@ -45,7 +45,7 @@
       "rank": 4,
       "masked": "missbridie",
       "hash": "ee3752b6b9ffa3b3",
-      "wagered": 128.21,
+      "wagered": 136.03,
       "prize": 60
     },
     {
@@ -87,7 +87,7 @@
       "rank": 10,
       "masked": "Besoo442",
       "hash": "7f7881c902bfb203",
-      "wagered": 22,
+      "wagered": 27.5,
       "prize": 0
     },
     {
