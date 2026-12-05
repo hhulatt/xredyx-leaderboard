@@ -15,10 +15,10 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 5774.39,
-  "playerCount": 15,
-  "cacheUpdatedAt": "2026-12-04 12:14:39",
-  "updatedAt": "2026-12-04T12:14:39.252Z",
+  "totalWagered": 6193.88,
+  "playerCount": 16,
+  "cacheUpdatedAt": "2026-12-05 04:12:53",
+  "updatedAt": "2026-12-05T04:12:53.753Z",
   "entries": [
     {
       "rank": 1,
@@ -31,14 +31,14 @@
       "rank": 2,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 1921.27,
+      "wagered": 2338.36,
       "prize": 120
     },
     {
       "rank": 3,
       "masked": "Viivk",
       "hash": "a754cda74ff77c40",
-      "wagered": 370.88,
+      "wagered": 371.86,
       "prize": 80
     },
     {
@@ -73,7 +73,7 @@
       "rank": 8,
       "masked": "DJNS",
       "hash": "cfcceb8a5ad4808b",
-      "wagered": 29.27,
+      "wagered": 30.01,
       "prize": 0
     },
     {
@@ -106,20 +106,27 @@
     },
     {
       "rank": 13,
+      "masked": "sava222",
+      "hash": "781170dfefbebb2a",
+      "wagered": 0.68,
+      "prize": 0
+    },
+    {
+      "rank": 14,
       "masked": "danielusx",
       "hash": "80022544280ae026",
       "wagered": 0.31,
       "prize": 0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "masked": "sextos007",
       "hash": "ca796ee6ada2d15e",
       "wagered": 0.3,
       "prize": 0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "masked": "SkillTheRed",
       "hash": "088318184ca5ffc2",
       "wagered": 0.06,
