@@ -15,10 +15,10 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 6193.88,
+  "totalWagered": 6248.56,
   "playerCount": 16,
-  "cacheUpdatedAt": "2026-12-05 04:12:53",
-  "updatedAt": "2026-12-05T04:12:53.753Z",
+  "cacheUpdatedAt": "2026-12-05 05:25:45",
+  "updatedAt": "2026-12-05T05:25:45.804Z",
   "entries": [
     {
       "rank": 1,
@@ -43,16 +43,16 @@
     },
     {
       "rank": 4,
-      "masked": "missbridie",
-      "hash": "ee3752b6b9ffa3b3",
-      "wagered": 136.03,
+      "masked": "Neurochronic",
+      "hash": "612d5847d20602be",
+      "wagered": 180.3,
       "prize": 60
     },
     {
       "rank": 5,
-      "masked": "Neurochronic",
-      "hash": "612d5847d20602be",
-      "wagered": 125.61,
+      "masked": "missbridie",
+      "hash": "ee3752b6b9ffa3b3",
+      "wagered": 136.03,
       "prize": 40
     },
     {
