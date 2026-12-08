@@ -15,10 +15,10 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 13399.66,
+  "totalWagered": 13400.45,
   "playerCount": 16,
-  "cacheUpdatedAt": "2026-12-08 08:07:33",
-  "updatedAt": "2026-12-08T08:07:33.376Z",
+  "cacheUpdatedAt": "2026-12-08 09:10:47",
+  "updatedAt": "2026-12-08T09:10:47.665Z",
   "entries": [
     {
       "rank": 1,
@@ -31,7 +31,7 @@
       "rank": 2,
       "masked": "Tina1984",
       "hash": "215cce1b45439708",
-      "wagered": 3071.46,
+      "wagered": 3072.24,
       "prize": 120
     },
     {
