@@ -15,16 +15,16 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 25527.3,
+  "totalWagered": 25544.1,
   "playerCount": 19,
-  "cacheUpdatedAt": "2026-12-15 16:39:26",
-  "updatedAt": "2026-12-15T16:39:26.124Z",
+  "cacheUpdatedAt": "2026-12-15 17:46:49",
+  "updatedAt": "2026-12-15T17:46:49.689Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 15716.43,
+      "wagered": 15733.23,
       "prize": 200
     },
     {
