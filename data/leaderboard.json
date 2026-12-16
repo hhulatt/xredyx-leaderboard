@@ -15,30 +15,30 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 25544.1,
-  "playerCount": 19,
-  "cacheUpdatedAt": "2026-12-15 17:46:49",
-  "updatedAt": "2026-12-15T17:46:49.689Z",
+  "totalWagered": 27548.57,
+  "playerCount": 20,
+  "cacheUpdatedAt": "2026-12-16 10:09:42",
+  "updatedAt": "2026-12-16T10:09:42.115Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 15733.23,
+      "wagered": 17665.88,
       "prize": 200
     },
     {
       "rank": 2,
       "masked": "Tina1984",
       "hash": "215cce1b45439708",
-      "wagered": 4014.49,
+      "wagered": 4035.2,
       "prize": 120
     },
     {
       "rank": 3,
       "masked": "missbridie",
       "hash": "ee3752b6b9ffa3b3",
-      "wagered": 2086.67,
+      "wagered": 2088,
       "prize": 80
     },
     {
@@ -59,7 +59,7 @@
       "rank": 6,
       "masked": "danielusx",
       "hash": "80022544280ae026",
-      "wagered": 771.88,
+      "wagered": 788.98,
       "prize": 0
     },
     {
@@ -80,7 +80,7 @@
       "rank": 9,
       "masked": "sava222",
       "hash": "781170dfefbebb2a",
-      "wagered": 60.08,
+      "wagered": 77.03,
       "prize": 0
     },
     {
@@ -113,41 +113,48 @@
     },
     {
       "rank": 14,
+      "masked": "MindH4cker",
+      "hash": "2f0d02b65dc89dd0",
+      "wagered": 14.42,
+      "prize": 0
+    },
+    {
+      "rank": 15,
       "masked": "P240okemon",
       "hash": "3731365172dd4110",
       "wagered": 7.5,
       "prize": 0
     },
     {
-      "rank": 15,
-      "masked": "MindH4cker",
-      "hash": "2f0d02b65dc89dd0",
-      "wagered": 3.71,
+      "rank": 16,
+      "masked": "lara223",
+      "hash": "007836fbdb6dfc40",
+      "wagered": 5.02,
       "prize": 0
     },
     {
-      "rank": 16,
+      "rank": 17,
       "masked": "StiffDoll480",
       "hash": "709f212c5445667d",
       "wagered": 3.05,
       "prize": 0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "masked": "Sosso27",
       "hash": "0877a446ab2bf451",
       "wagered": 1.92,
       "prize": 0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "masked": "sextos007",
       "hash": "ca796ee6ada2d15e",
       "wagered": 0.35,
       "prize": 0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "masked": "SkillTheRed",
       "hash": "088318184ca5ffc2",
       "wagered": 0.06,
