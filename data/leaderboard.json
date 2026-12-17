@@ -15,16 +15,16 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 27548.57,
+  "totalWagered": 29008.84,
   "playerCount": 20,
-  "cacheUpdatedAt": "2026-12-16 10:41:28",
-  "updatedAt": "2026-12-16T10:41:28.829Z",
+  "cacheUpdatedAt": "2026-12-17 03:09:21",
+  "updatedAt": "2026-12-17T03:09:21.587Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 17665.88,
+      "wagered": 17675.51,
       "prize": 200
     },
     {
@@ -36,23 +36,23 @@
     },
     {
       "rank": 3,
-      "masked": "missbridie",
-      "hash": "ee3752b6b9ffa3b3",
-      "wagered": 2088,
+      "masked": "kaszirobi",
+      "hash": "8c877b284ae7f7e6",
+      "wagered": 2551.28,
       "prize": 80
     },
     {
       "rank": 4,
-      "masked": "kaszirobi",
-      "hash": "8c877b284ae7f7e6",
-      "wagered": 1160.6,
+      "masked": "missbridie",
+      "hash": "ee3752b6b9ffa3b3",
+      "wagered": 2088.76,
       "prize": 60
     },
     {
       "rank": 5,
       "masked": "Viivk",
       "hash": "a754cda74ff77c40",
-      "wagered": 934.75,
+      "wagered": 993.39,
       "prize": 40
     },
     {
@@ -73,7 +73,7 @@
       "rank": 8,
       "masked": "DJNS",
       "hash": "cfcceb8a5ad4808b",
-      "wagered": 146.12,
+      "wagered": 146.68,
       "prize": 0
     },
     {
