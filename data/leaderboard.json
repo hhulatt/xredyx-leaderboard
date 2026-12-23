@@ -15,30 +15,30 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 36761.7,
+  "totalWagered": 37478.8,
   "playerCount": 26,
-  "cacheUpdatedAt": "2026-12-22 04:58:16",
-  "updatedAt": "2026-12-22T04:58:16.251Z",
+  "cacheUpdatedAt": "2026-12-23 03:15:04",
+  "updatedAt": "2026-12-23T03:15:04.138Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 18543.71,
+      "wagered": 18544.01,
       "prize": 200
     },
     {
       "rank": 2,
       "masked": "missbridie",
       "hash": "ee3752b6b9ffa3b3",
-      "wagered": 5792,
+      "wagered": 6217.94,
       "prize": 120
     },
     {
       "rank": 3,
       "masked": "Tina1984",
       "hash": "215cce1b45439708",
-      "wagered": 5359.81,
+      "wagered": 5360.92,
       "prize": 80
     },
     {
@@ -52,7 +52,7 @@
       "rank": 5,
       "masked": "Viivk",
       "hash": "a754cda74ff77c40",
-      "wagered": 1512.48,
+      "wagered": 1561.42,
       "prize": 40
     },
     {
@@ -64,16 +64,16 @@
     },
     {
       "rank": 7,
-      "masked": "Neurochronic",
-      "hash": "612d5847d20602be",
-      "wagered": 575.75,
+      "masked": "DJNS",
+      "hash": "cfcceb8a5ad4808b",
+      "wagered": 711.92,
       "prize": 0
     },
     {
       "rank": 8,
-      "masked": "DJNS",
-      "hash": "cfcceb8a5ad4808b",
-      "wagered": 482.78,
+      "masked": "Neurochronic",
+      "hash": "612d5847d20602be",
+      "wagered": 575.75,
       "prize": 0
     },
     {
@@ -108,21 +108,21 @@
       "rank": 13,
       "masked": "Seathy98",
       "hash": "27de18ad035868f4",
-      "wagered": 85.69,
+      "wagered": 85.87,
       "prize": 0
     },
     {
       "rank": 14,
-      "masked": "Pate85",
-      "hash": "41ac38319d9f0e9f",
-      "wagered": 64,
+      "masked": "Besoo442",
+      "hash": "7f7881c902bfb203",
+      "wagered": 74.18,
       "prize": 0
     },
     {
       "rank": 15,
-      "masked": "Besoo442",
-      "hash": "7f7881c902bfb203",
-      "wagered": 62.68,
+      "masked": "Pate85",
+      "hash": "41ac38319d9f0e9f",
+      "wagered": 64,
       "prize": 0
     },
     {
