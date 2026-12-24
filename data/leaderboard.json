@@ -15,16 +15,16 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 37478.8,
+  "totalWagered": 38887.23,
   "playerCount": 26,
-  "cacheUpdatedAt": "2026-12-23 04:12:12",
-  "updatedAt": "2026-12-23T04:12:12.903Z",
+  "cacheUpdatedAt": "2026-12-24 03:07:49",
+  "updatedAt": "2026-12-24T03:07:50.025Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 18544.01,
+      "wagered": 18665.47,
       "prize": 200
     },
     {
@@ -38,7 +38,7 @@
       "rank": 3,
       "masked": "Tina1984",
       "hash": "215cce1b45439708",
-      "wagered": 5360.92,
+      "wagered": 5509.9,
       "prize": 80
     },
     {
@@ -52,28 +52,28 @@
       "rank": 5,
       "masked": "Viivk",
       "hash": "a754cda74ff77c40",
-      "wagered": 1561.42,
+      "wagered": 1768.52,
       "prize": 40
     },
     {
       "rank": 6,
+      "masked": "Neurochronic",
+      "hash": "612d5847d20602be",
+      "wagered": 1457.78,
+      "prize": 0
+    },
+    {
+      "rank": 7,
       "masked": "danielusx",
       "hash": "80022544280ae026",
       "wagered": 789.06,
       "prize": 0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "masked": "DJNS",
       "hash": "cfcceb8a5ad4808b",
-      "wagered": 711.92,
-      "prize": 0
-    },
-    {
-      "rank": 8,
-      "masked": "Neurochronic",
-      "hash": "612d5847d20602be",
-      "wagered": 575.75,
+      "wagered": 748.9,
       "prize": 0
     },
     {
@@ -92,16 +92,16 @@
     },
     {
       "rank": 11,
-      "masked": "Owenmc",
-      "hash": "a7d63547cae5ea3b",
-      "wagered": 111.12,
+      "masked": "Daiminister",
+      "hash": "b6004a6c15d7675e",
+      "wagered": 112.74,
       "prize": 0
     },
     {
       "rank": 12,
-      "masked": "Daiminister",
-      "hash": "b6004a6c15d7675e",
-      "wagered": 110.86,
+      "masked": "Owenmc",
+      "hash": "a7d63547cae5ea3b",
+      "wagered": 111.12,
       "prize": 0
     },
     {
@@ -115,7 +115,7 @@
       "rank": 14,
       "masked": "Besoo442",
       "hash": "7f7881c902bfb203",
-      "wagered": 74.18,
+      "wagered": 84.18,
       "prize": 0
     },
     {
