@@ -15,23 +15,23 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 38887.23,
+  "totalWagered": 39532.04,
   "playerCount": 26,
-  "cacheUpdatedAt": "2026-12-24 04:19:21",
-  "updatedAt": "2026-12-24T04:19:21.654Z",
+  "cacheUpdatedAt": "2026-12-25 02:58:34",
+  "updatedAt": "2026-12-25T02:58:34.258Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 18665.47,
+      "wagered": 18665.97,
       "prize": 200
     },
     {
       "rank": 2,
       "masked": "missbridie",
       "hash": "ee3752b6b9ffa3b3",
-      "wagered": 6217.94,
+      "wagered": 6618.94,
       "prize": 120
     },
     {
@@ -52,28 +52,28 @@
       "rank": 5,
       "masked": "Viivk",
       "hash": "a754cda74ff77c40",
-      "wagered": 1768.52,
+      "wagered": 1945.65,
       "prize": 40
     },
     {
       "rank": 6,
       "masked": "Neurochronic",
       "hash": "612d5847d20602be",
-      "wagered": 1457.78,
+      "wagered": 1458.65,
       "prize": 0
     },
     {
       "rank": 7,
-      "masked": "danielusx",
-      "hash": "80022544280ae026",
-      "wagered": 789.06,
+      "masked": "DJNS",
+      "hash": "cfcceb8a5ad4808b",
+      "wagered": 803.48,
       "prize": 0
     },
     {
       "rank": 8,
-      "masked": "DJNS",
-      "hash": "cfcceb8a5ad4808b",
-      "wagered": 748.9,
+      "masked": "danielusx",
+      "hash": "80022544280ae026",
+      "wagered": 789.06,
       "prize": 0
     },
     {
@@ -87,7 +87,7 @@
       "rank": 10,
       "masked": "sava222",
       "hash": "781170dfefbebb2a",
-      "wagered": 227.47,
+      "wagered": 227.7,
       "prize": 0
     },
     {
@@ -106,16 +106,16 @@
     },
     {
       "rank": 13,
-      "masked": "Seathy98",
-      "hash": "27de18ad035868f4",
-      "wagered": 85.87,
+      "masked": "Besoo442",
+      "hash": "7f7881c902bfb203",
+      "wagered": 94.68,
       "prize": 0
     },
     {
       "rank": 14,
-      "masked": "Besoo442",
-      "hash": "7f7881c902bfb203",
-      "wagered": 84.18,
+      "masked": "Seathy98",
+      "hash": "27de18ad035868f4",
+      "wagered": 85.87,
       "prize": 0
     },
     {
