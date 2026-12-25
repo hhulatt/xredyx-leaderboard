@@ -15,10 +15,10 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 39532.04,
+  "totalWagered": 39532.11,
   "playerCount": 26,
-  "cacheUpdatedAt": "2026-12-25 02:58:34",
-  "updatedAt": "2026-12-25T02:58:34.258Z",
+  "cacheUpdatedAt": "2026-12-25 03:59:02",
+  "updatedAt": "2026-12-25T03:59:02.522Z",
   "entries": [
     {
       "rank": 1,
@@ -136,7 +136,7 @@
       "rank": 17,
       "masked": "LeDropcatz",
       "hash": "304a3e2d514c0845",
-      "wagered": 35.36,
+      "wagered": 35.43,
       "prize": 0
     },
     {
