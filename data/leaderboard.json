@@ -15,30 +15,30 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 39532.11,
+  "totalWagered": 40830.07,
   "playerCount": 26,
-  "cacheUpdatedAt": "2026-12-25 03:59:02",
-  "updatedAt": "2026-12-25T03:59:02.522Z",
+  "cacheUpdatedAt": "2026-12-26 02:53:11",
+  "updatedAt": "2026-12-26T02:53:11.248Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 18665.97,
+      "wagered": 19094.96,
       "prize": 200
     },
     {
       "rank": 2,
       "masked": "missbridie",
       "hash": "ee3752b6b9ffa3b3",
-      "wagered": 6618.94,
+      "wagered": 7257.85,
       "prize": 120
     },
     {
       "rank": 3,
       "masked": "Tina1984",
       "hash": "215cce1b45439708",
-      "wagered": 5509.9,
+      "wagered": 5690.3,
       "prize": 80
     },
     {
@@ -52,28 +52,28 @@
       "rank": 5,
       "masked": "Viivk",
       "hash": "a754cda74ff77c40",
-      "wagered": 1945.65,
+      "wagered": 1946.07,
       "prize": 40
     },
     {
       "rank": 6,
       "masked": "Neurochronic",
       "hash": "612d5847d20602be",
-      "wagered": 1458.65,
+      "wagered": 1481.63,
       "prize": 0
     },
     {
       "rank": 7,
       "masked": "DJNS",
       "hash": "cfcceb8a5ad4808b",
-      "wagered": 803.48,
+      "wagered": 813.83,
       "prize": 0
     },
     {
       "rank": 8,
       "masked": "danielusx",
       "hash": "80022544280ae026",
-      "wagered": 789.06,
+      "wagered": 789.14,
       "prize": 0
     },
     {
@@ -94,7 +94,7 @@
       "rank": 11,
       "masked": "Daiminister",
       "hash": "b6004a6c15d7675e",
-      "wagered": 112.74,
+      "wagered": 113.6,
       "prize": 0
     },
     {
@@ -108,7 +108,7 @@
       "rank": 13,
       "masked": "Besoo442",
       "hash": "7f7881c902bfb203",
-      "wagered": 94.68,
+      "wagered": 109.68,
       "prize": 0
     },
     {
