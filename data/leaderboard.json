@@ -15,23 +15,23 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 47725.53,
+  "totalWagered": 59572.78,
   "playerCount": 28,
-  "cacheUpdatedAt": "2026-12-30 04:17:03",
-  "updatedAt": "2026-12-30T04:20:39.039Z",
+  "cacheUpdatedAt": "2026-12-31 03:35:42",
+  "updatedAt": "2026-12-31T03:35:42.211Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Fxblede",
       "hash": "d96a169f76878002",
-      "wagered": 20543.25,
+      "wagered": 20544.6,
       "prize": 200
     },
     {
       "rank": 2,
       "masked": "missbridie",
       "hash": "ee3752b6b9ffa3b3",
-      "wagered": 8010.88,
+      "wagered": 19599.12,
       "prize": 120
     },
     {
@@ -45,21 +45,21 @@
       "rank": 4,
       "masked": "kaszirobi",
       "hash": "8c877b284ae7f7e6",
-      "wagered": 3090.46,
+      "wagered": 3092.16,
       "prize": 60
     },
     {
       "rank": 5,
       "masked": "Viivk",
       "hash": "a754cda74ff77c40",
-      "wagered": 2905.23,
+      "wagered": 2913.66,
       "prize": 40
     },
     {
       "rank": 6,
       "masked": "Neurochronic",
       "hash": "612d5847d20602be",
-      "wagered": 1554.33,
+      "wagered": 1613.1,
       "prize": 0
     },
     {
@@ -78,16 +78,16 @@
     },
     {
       "rank": 9,
-      "masked": "lw66610",
-      "hash": "b7557a20395e652f",
-      "wagered": 641.42,
+      "masked": "Besoo442",
+      "hash": "7f7881c902bfb203",
+      "wagered": 664.75,
       "prize": 0
     },
     {
       "rank": 10,
-      "masked": "Besoo442",
-      "hash": "7f7881c902bfb203",
-      "wagered": 544.72,
+      "masked": "lw66610",
+      "hash": "b7557a20395e652f",
+      "wagered": 643.13,
       "prize": 0
     },
     {
@@ -101,14 +101,14 @@
       "rank": 12,
       "masked": "sava222",
       "hash": "781170dfefbebb2a",
-      "wagered": 227.91,
+      "wagered": 294.92,
       "prize": 0
     },
     {
       "rank": 13,
       "masked": "Daiminister",
       "hash": "b6004a6c15d7675e",
-      "wagered": 114.04,
+      "wagered": 114.06,
       "prize": 0
     },
     {
