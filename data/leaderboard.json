@@ -15,10 +15,10 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 1773.25,
-  "playerCount": 2,
-  "cacheUpdatedAt": "2027-01-01 04:47:49",
-  "updatedAt": "2027-01-01T04:47:49.669Z",
+  "totalWagered": 3951.9,
+  "playerCount": 9,
+  "cacheUpdatedAt": "2027-01-02 03:14:04",
+  "updatedAt": "2027-01-02T03:17:35.293Z",
   "entries": [
     {
       "rank": 1,
@@ -29,10 +29,59 @@
     },
     {
       "rank": 2,
+      "masked": "Sosso27",
+      "hash": "0877a446ab2bf451",
+      "wagered": 805.39,
+      "prize": 120
+    },
+    {
+      "rank": 3,
       "masked": "kaszirobi",
       "hash": "8c877b284ae7f7e6",
-      "wagered": 2.94,
-      "prize": 120
+      "wagered": 755.14,
+      "prize": 80
+    },
+    {
+      "rank": 4,
+      "masked": "Fxblede",
+      "hash": "d96a169f76878002",
+      "wagered": 461.59,
+      "prize": 60
+    },
+    {
+      "rank": 5,
+      "masked": "DJNS",
+      "hash": "cfcceb8a5ad4808b",
+      "wagered": 103.01,
+      "prize": 40
+    },
+    {
+      "rank": 6,
+      "masked": "Viivk",
+      "hash": "a754cda74ff77c40",
+      "wagered": 46.26,
+      "prize": 0
+    },
+    {
+      "rank": 7,
+      "masked": "Besoo442",
+      "hash": "7f7881c902bfb203",
+      "wagered": 10,
+      "prize": 0
+    },
+    {
+      "rank": 8,
+      "masked": "lw66610",
+      "hash": "b7557a20395e652f",
+      "wagered": 0.12,
+      "prize": 0
+    },
+    {
+      "rank": 9,
+      "masked": "floraxred",
+      "hash": "b467efbe20359df4",
+      "wagered": 0.07,
+      "prize": 0
     }
   ]
 }
